@@ -138,3 +138,12 @@ const entries = Object.entries(userInfo3);
 
 console.log(entries);
 // Ожидаемый вывод: [['name', 'Артур'], ['age', 25], ['city', 'Москва']]
+
+// Задача 14: Дан объект. Верните сумму его значений.
+
+const prices = { a: 10, b: 20, c: 30 };
+
+// Ваше решение (цепочка: получаем значения -> считаем сумму):
+const total = Object.values(prices).reduce((acc, price) => acc + price, 0);
+
+console.log(total); // Ожидаемый вывод: 60
