@@ -46,3 +46,14 @@ const numbers6 = [1, 2, 2, 3, 4, 4, 5, 1];
 const uniqueNumbers = [...new Set(numbers6)];
 
 console.log(uniqueNumbers); // Ожидаемый вывод: [1, 2, 3, 4, 5]
+
+// Задача 7: Дан массив чисел. Верните сумму только положительных чисел.
+
+const numbers7 = [1, -2, 3, -4, 5];
+
+// Ваше решение (комбинируем filter и reduce):
+const sumPositive = numbers7
+  .filter(num => num > 0)
+  .reduce((acc, num) => acc + num, 0);
+
+console.log(sumPositive); // Ожидаемый вывод: 9
