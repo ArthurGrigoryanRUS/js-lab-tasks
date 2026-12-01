@@ -57,3 +57,16 @@ const sumPositive = numbers7
   .reduce((acc, num) => acc + num, 0);
 
 console.log(sumPositive); // Ожидаемый вывод: 9
+
+// Задача 8: Дан массив объектов. Верните массив имен.
+
+const users = [
+  { name: "Анна", age: 25 },
+  { name: "Иван", age: 30 },
+  { name: "Олег", age: 22 }
+];
+
+// Ваше решение:
+const names = users.map(user => user.name);
+
+console.log(names); // Ожидаемый вывод: ["Анна", "Иван", "Олег"]
