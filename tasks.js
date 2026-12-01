@@ -124,3 +124,17 @@ const userInfo2 = {
 const values = Object.values(userInfo2);
 
 console.log(values); // Ожидаемый вывод: ['Артур', 25, 'Москва']
+
+// Задача 13: Дан объект. Верните массив пар [ключ, значение].
+
+const userInfo3 = {
+  name: "Артур",
+  age: 25,
+  city: "Москва"
+};
+
+// Ваше решение:
+const entries = Object.entries(userInfo3);
+
+console.log(entries);
+// Ожидаемый вывод: [['name', 'Артур'], ['age', 25], ['city', 'Москва']]
