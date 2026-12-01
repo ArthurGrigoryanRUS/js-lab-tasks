@@ -147,3 +147,16 @@ const prices = { a: 10, b: 20, c: 30 };
 const total = Object.values(prices).reduce((acc, price) => acc + price, 0);
 
 console.log(total); // Ожидаемый вывод: 60
+
+// Задача 15: Дан массив объектов. Верните общую сумму зарплат.
+
+const employees = [
+  { name: "Анна", salary: 50000 },
+  { name: "Иван", salary: 60000 },
+  { name: "Олег", salary: 55000 }
+];
+
+// Ваше решение:
+const totalSalary = employees.reduce((acc, employee) => acc + employee.salary, 0);
+
+console.log(totalSalary); // Ожидаемый вывод: 165000
