@@ -70,3 +70,18 @@ const users = [
 const names = users.map(user => user.name);
 
 console.log(names); // Ожидаемый вывод: ["Анна", "Иван", "Олег"]
+
+// Задача 9: Дан массив объектов. Верните пользователей старше 18 лет.
+
+const people = [
+  { name: "Анна", age: 25 },
+  { name: "Иван", age: 16 },
+  { name: "Олег", age: 22 },
+  { name: "Мария", age: 15 }
+];
+
+// Ваше решение:
+const adults = people.filter(person => person.age > 18);
+
+console.log(adults);
+// Ожидаемый вывод: [{ name: 'Анна', age: 25 }, { name: 'Олег', age: 22 }]
