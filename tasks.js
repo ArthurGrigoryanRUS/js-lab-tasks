@@ -98,3 +98,16 @@ const usersList = [
 const foundUser = usersList.find(user => user.id === 2);
 
 console.log(foundUser); // Ожидаемый вывод: { id: 2, name: 'Иван' }
+
+// Задача 11: Дан объект. Верните массив его ключей.
+
+const userInfo = {
+  name: "Артур",
+  age: 25,
+  city: "Москва"
+};
+
+// Ваше решение:
+const keys = Object.keys(userInfo);
+
+console.log(keys); // Ожидаемый вывод: ['name', 'age', 'city']
