@@ -85,3 +85,16 @@ const adults = people.filter(person => person.age > 18);
 
 console.log(adults);
 // Ожидаемый вывод: [{ name: 'Анна', age: 25 }, { name: 'Олег', age: 22 }]
+
+// Задача 10: Дан массив объектов. Найдите пользователя по id.
+
+const usersList = [
+  { id: 1, name: "Анна" },
+  { id: 2, name: "Иван" },
+  { id: 3, name: "Олег" }
+];
+
+// Ваше решение:
+const foundUser = usersList.find(user => user.id === 2);
+
+console.log(foundUser); // Ожидаемый вывод: { id: 2, name: 'Иван' }
