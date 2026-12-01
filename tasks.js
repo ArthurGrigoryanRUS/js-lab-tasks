@@ -111,3 +111,16 @@ const userInfo = {
 const keys = Object.keys(userInfo);
 
 console.log(keys); // Ожидаемый вывод: ['name', 'age', 'city']
+
+// Задача 12: Дан объект. Верните массив его значений.
+
+const userInfo2 = {
+  name: "Артур",
+  age: 25,
+  city: "Москва"
+};
+
+// Ваше решение:
+const values = Object.values(userInfo2);
+
+console.log(values); // Ожидаемый вывод: ['Артур', 25, 'Москва']
