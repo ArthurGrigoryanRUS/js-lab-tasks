@@ -28,3 +28,12 @@ const numbers4 = [5, 12, 8, 130, 44];
 const maxNumber = numbers4.reduce((max, num) => num > max ? num : max, numbers4[0]);
 
 console.log(maxNumber); // Ожидаемый вывод: 130
+
+// Задача 5: Дан массив строк. Верните массив их длин.
+
+const words = ["яблоко", "груша", "слива"];
+
+// Ваше решение:
+const lengths = words.map(word => word.length);
+
+console.log(lengths); // Ожидаемый вывод: [6, 5, 5]
