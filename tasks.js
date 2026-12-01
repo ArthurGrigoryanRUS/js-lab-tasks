@@ -37,3 +37,12 @@ const words = ["яблоко", "груша", "слива"];
 const lengths = words.map(word => word.length);
 
 console.log(lengths); // Ожидаемый вывод: [6, 5, 5]
+
+// Задача 6: Дан массив чисел. Верните новый массив без дубликатов.
+
+const numbers6 = [1, 2, 2, 3, 4, 4, 5, 1];
+
+// Ваше решение:
+const uniqueNumbers = [...new Set(numbers6)];
+
+console.log(uniqueNumbers); // Ожидаемый вывод: [1, 2, 3, 4, 5]
