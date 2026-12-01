@@ -19,3 +19,12 @@ const numbers3 = [10, 20, 30, 40];
 const sum = numbers3.reduce((acc, num) => acc + num, 0);
 
 console.log(sum); // Ожидаемый вывод: 100
+
+// Задача 4: Дан массив чисел. Найдите максимальное число.
+
+const numbers4 = [5, 12, 8, 130, 44];
+
+// Ваше решение:
+const maxNumber = numbers4.reduce((max, num) => num > max ? num : max, numbers4[0]);
+
+console.log(maxNumber); // Ожидаемый вывод: 130
